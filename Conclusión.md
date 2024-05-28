@@ -1,3 +1,3 @@
-# Conclusión
+## Conclusión
 
 Este proyecto final de grado representa una fusión entre la tecnología móvil y el entretenimiento nocturno, destacando cómo las soluciones tecnológicas pueden transformar y mejorar experiencias tradicionales. La aplicación móvil para solicitudes musicales en discotecas es un paso hacia la modernización de la interacción entre los asistentes y el DJ, ofreciendo una plataforma que no solo enriquece la experiencia del usuario, sino que también optimiza el trabajo del DJ, creando así una sinergia perfecta entre tecnología y entretenimiento.
