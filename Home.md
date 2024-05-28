@@ -1,1 +1,1 @@
-Welcome to the DjPay wiki!
+# Bienvenido a la Wiki de **DJ PAY!**
