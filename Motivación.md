@@ -6,7 +6,7 @@ Estas interrupciones no solo afectan la concentración y el flujo de trabajo del
 
 La idea de desarrollar una aplicación móvil que permita a los usuarios de una discoteca realizar peticiones musicales de manera ordenada y sin interrupciones directas al DJ nace de la necesidad de resolver estos desafíos. Al proporcionar una plataforma digital para las solicitudes, se busca:
 
-- **Mejorar la Eficiencia del DJ:** Permitiendo que el DJ se concentre en su desempeño sin interrupciones constantes, optimizando su tiempo y capacidad para mantener una atmósfera fluida y energizada.
+- **Mejorar la Eficiencia del DJ:** Permitiendo que el DJ se concentre en su desempeño sin interrupciones constantes, optimizando su tiempo y capacidad para mantener una atmósfera fluida y tranquila.
 - **Organizar las Peticiones:** A través de un sistema estructurado que prioriza y gestiona las solicitudes de los usuarios, evitando el caos y la duplicidad de canciones.
 - **Enriquecer la Experiencia del Usuario:** Dando a los asistentes una forma moderna y conveniente de interactuar con el DJ y participar en la creación de la atmósfera musical sin la necesidad de acercarse físicamente a la cabina del DJ.
 - **Aumentar la Satisfacción General:** Tanto del DJ como de los asistentes, al crear un entorno más profesional y menos caótico.
