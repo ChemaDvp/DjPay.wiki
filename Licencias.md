@@ -23,7 +23,7 @@ Este proyecto está protegido por derechos de autor y es propiedad exclusiva del
 
 Para solicitar permiso para usos adicionales, por favor contacta al desarrollador a través del siguiente correo electrónico:
 
-- **Correo Electrónico**: [tuemail@dominio.com]
+- **Correo Electrónico**: [administracionDjPay@yahoo.com]
 
 En tu solicitud, por favor incluye la siguiente información:
 - Tu nombre y detalles de contacto.
@@ -38,7 +38,7 @@ Este software está protegido por las leyes de derechos de autor y cualquier uso
 
 ---
 
-**© [Año] [Nombre del Desarrollador]. Todos los derechos reservados.**
+**© [Año - 2024] [ChemaDvp]. Todos los derechos reservados.**
 
 ---
 
