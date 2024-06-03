@@ -5,7 +5,6 @@ Queremos expresar nuestro más sincero agradecimiento a algunas personas en part
 - @MrHarvyson: A nuestro profesor de desarrollo Android en segundo curso.
 Por último y ni mucho menos importante... a
 - @juakylc: Por arrojar un haz de luz, cuando era todo oscuridad, cual Maestro Jedi a su joven Padawan.
-@javi-23
 
 
 Agradecemos también a todos los miembros del profesorado que hemos tenido durante estos 2 años sin excepciones y al resto de nuestros compañeros de clase.
