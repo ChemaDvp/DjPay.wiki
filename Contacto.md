@@ -1,3 +1,3 @@
-<p align="center">
-  <img src="https://via.placeholder.com/1" alt="Título Centrado" />
-</p>
+Para más información o preguntas, por favor contacta al equipo de desarrollo.
+
+¡Gracias por usar la API de Dj Pay!
