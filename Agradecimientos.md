@@ -8,6 +8,6 @@ Por último y ni mucho, menos importante... a
 - @juakylc: Por arrojar un haz de luz, cuando era todo oscuridad, cual Maestro Jedi a su joven Padawan.
 
 
-Agradecemos también a todos los miembros del profesorado que hemos tenido durante estos 2 años sin excepciones y al resto de nuestros compañeros de clase.
+Agradezco también a todos los miembros del profesorado que hemos tenido durante estos 2 años sin excepciones y al resto de compañeros de clase.
 
 ¡Gracias a todos por hacer de este proyecto una realidad!
