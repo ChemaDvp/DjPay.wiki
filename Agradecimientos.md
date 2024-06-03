@@ -4,7 +4,7 @@ Queremos expresar nuestro más sincero agradecimiento a algunas personas en part
 - @josemaripv , @dblancou y @IgnacioRuiz01: A mi quinta de SOLTEL por el apoyo moral en momentos críticos en el proceso de realización de este TFG.
 - @MrHarvyson: A nuestro profesor de desarrollo Android en segundo curso.
 
-Por último y ni mucho menos importante... a
+Por último y ni mucho, menos importante... a
 - @juakylc: Por arrojar un haz de luz, cuando era todo oscuridad, cual Maestro Jedi a su joven Padawan.
 
 
