@@ -1,4 +1,4 @@
-Queremos expresar nuestro más sincero agradecimiento a algunas personas en particular que han contribuido a que la Dj Pay sea una realidad:
+Queremos expresar nuestro más sincero agradecimiento a algunas personas en particular que han contribuido a que la Dj Pay sea una realidad a...
 
 - @javi-23  y @anavarro: Por su ayuda desinteresada y alentadora a la hora de la resolución de problemas en el Backend.
 - @josemaripv , @dblancou y @IgnacioRuiz01: A mi quinta de SOLTEL por el apoyo moral en momentos críticos en el proceso de realización de este TFG.
