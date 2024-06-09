@@ -6,7 +6,7 @@
 
 1. **Obtener el Enlace de Descarga**
    - Haz clic en el siguiente enlace para descargar el archivo APK de DJ Pay desde MediaFire:
-     - [Descargar DJ Pay](https://www.mediafire.com/file/v101dhvmjgsbg0o/DjPay.apk/file)
+     - [Descargar DJ Pay](https://www.mediafire.com/file/thzfckomb3twnzw/DjPay.apk/file)
 
 2. **Iniciar la Descarga**
    - Al hacer clic en el enlace, se abrirá la página de MediaFire.
