@@ -24,7 +24,7 @@
    - Una vez que la descarga haya finalizado, abre el gestor de archivos de tu dispositivo y navega a la carpeta de descargas.
 
 2. **Instalar la Aplicación**
-   - Encuentra el archivo `DJ_Pay.apk` y tócala para iniciar la instalación.
+   - Encuentra el archivo `DjPay.apk` y tócala para iniciar la instalación.
    - Sigue las instrucciones en pantalla para completar la instalación.
 
 ---
